@@ -6749,5 +6749,25 @@
     "poster": "https://pad.mymovies.it/filmclub/2006/08/203/locandina.jpg",
     "synopsis": "Un broker londinese eredita dallo zio una tenuta con vigneto in Provenza e parte deciso a venderla. Tra ricordi d’infanzia, incontri inattesi e l’attrazione per una donna del posto, comincia a mettere in discussione la vita che si è costruito.",
     "addedAt": "2026-11-07T15:59:39.692990+00:00"
+  },
+  {
+    "id": "rememberme-2010",
+    "title": "Remember Me",
+    "year": 2010,
+    "director": "Allen Coulter",
+    "actors": [
+      "Robert Pattinson",
+      "Emilie de Ravin",
+      "Pierce Brosnan",
+      "Chris Cooper",
+      "Lena Olin"
+    ],
+    "genres": [
+      "Drama",
+      "Romance"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2009/06/166/locandina.jpg",
+    "synopsis": "Un giovane newyorkese segnato da un lutto familiare incontra una studentessa con un passato doloroso. La relazione offre a entrambi una possibilità di ricominciare, mentre i rapporti con le rispettive famiglie mettono alla prova il loro equilibrio.",
+    "addedAt": "2026-12-12T14:07:04.911016+00:00"
   }
 ]
