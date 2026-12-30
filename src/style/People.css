@@ -13,3 +13,26 @@
 /* Actor portraits */
 .actor-avatar{overflow:hidden}.actor-avatar img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 22%}.actor-avatar.large{width:160px;height:160px;border-radius:12px}.actor-photo-credit{font-size:10px;color:var(--muted);margin:-18px 0 30px}.actor-photo-credit a{text-decoration:underline;text-underline-offset:3px}.actor-photo-credit a:hover{color:var(--accent)}
 @media(max-width:760px){.actor-avatar.large{width:96px;height:120px;border-radius:8px}.actor-profile-heading{align-items:center}.actor-profile-heading>div{min-width:0}.actor-profile-heading h1{overflow-wrap:anywhere}}
+
+/* Film details: compact heading on phones, full-width reading and random actions. */
+.film-detail .movie-detail-body{min-width:0}.film-detail .movie-detail-heading h2{overflow-wrap:anywhere}.film-detail .movie-detail-director{margin:0 0 24px;line-height:1.6;color:var(--muted)}.movie-detail-director .detail-label{display:block;margin-bottom:5px}.film-detail .inspiration-actions{margin:0 0 24px;padding:0 0 20px;border-top:0;border-bottom:1px solid var(--line)}
+@media(max-width:760px){
+  .film-dialog{width:calc(100vw - 24px);max-width:calc(100vw - 24px);max-height:calc(100dvh - 24px);padding:48px 20px 24px;overscroll-behavior:contain}
+  .film-dialog>.close{z-index:2;top:7px;right:9px;min-width:40px;min-height:40px}
+  .film-dialog .film-detail{display:grid;grid-template-columns:104px minmax(0,1fr);gap:20px 16px;align-items:start}
+  .film-dialog .film-detail>.poster{position:static;grid-column:1;grid-row:1;width:100%;max-width:none;align-self:start}
+  .film-detail .movie-detail-body{display:contents}
+  .film-detail .movie-detail-body>*{grid-column:1/-1;min-width:0}
+  .film-detail .movie-detail-body>.movie-detail-heading{grid-column:2;grid-row:1}
+  .film-detail .movie-detail-heading .eyebrow{font-size:9px;line-height:1.7;letter-spacing:1px}
+  .film-detail .movie-detail-heading h2{font-size:clamp(22px,6vw,30px);line-height:1.15;margin:9px 0 12px}
+  .film-detail .movie-detail-director{font-size:12px;line-height:1.6;margin:0}
+  .film-detail .synopsis{margin:0}.film-detail .synopsis p{font-size:14px;line-height:1.8;margin:8px 0 0}
+  .film-detail .cast-links{margin-bottom:0}.film-detail .cast-link{min-height:38px;display:inline-flex;align-items:center}
+  .film-detail .inspiration-actions{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 12px;margin:0;padding:0 0 18px}
+  .film-detail .inspiration-actions>.eyebrow,.film-detail .inspiration-actions>.muted{grid-column:1/-1;width:auto}
+  .film-detail .inspiration-actions .button{width:100%;min-height:46px;padding:11px 12px;font-size:12px;gap:12px}
+  .film-detail .inspiration-actions .text-button{min-height:44px;font-size:11px;white-space:nowrap}
+  .film-detail .stamp{padding-top:18px;font-size:8px;line-height:1.6;letter-spacing:1.5px}
+}
+@media(max-width:350px){.film-dialog{padding-inline:16px}.film-dialog .film-detail{grid-template-columns:86px minmax(0,1fr);gap:18px 13px}.film-detail .inspiration-actions{grid-template-columns:1fr}.film-detail .inspiration-actions .text-button{justify-self:center;min-height:32px}}
