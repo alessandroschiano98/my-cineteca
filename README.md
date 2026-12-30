@@ -38,6 +38,6 @@ Il nome pubblico è VISIOLOGY. Il logo vettoriale `public/visiology-wordmark.svg
 
 ## Introduzione cinematografica
 
-L’intro dura 3,9 secondi e appare una volta per sessione della scheda. Si può saltare con il pulsante “Salta intro” o il tasto Esc. È disattivata quando è attiva la preferenza di sistema per il movimento ridotto e durante la gestione locale. Il catalogo si carica in parallelo; il focus e lo scorrimento vengono ripristinati all’uscita. Nessun audio.
+L’intro dura 3,9 secondi e appare una volta per sessione della scheda. Mostra solo il logo e i suoi effetti su fondo scuro. Si può saltare con Esc; il comando “Salta intro” appare solo quando raggiunto con Tab. È disattivata quando è attiva la preferenza di sistema per il movimento ridotto e durante la gestione locale. Il catalogo si carica in parallelo; il focus e lo scorrimento vengono ripristinati all’uscita. Nessun audio.
 
 Per rivederla: aggiungere `?intro=1` all’indirizzo. I tempi e gli effetti sono in `src/CinemaIntro.jsx` e `src/style/CinemaIntro.css`. L’occhio viene ritagliato dallo stesso SVG del logo, senza scaricare un’immagine aggiuntiva.
