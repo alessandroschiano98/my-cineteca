@@ -7313,5 +7313,276 @@
     "poster": "https://pad.mymovies.it/filmclub/2009/09/193/locandina.jpg",
     "synopsis": "Il giornalista Eddie Brock entra in contatto con un organismo alieno che si lega al suo corpo. Costretto a convivere con una presenza imprevedibile, scopre poteri pericolosi e un complotto che minaccia la città.",
     "addedAt": "2026-12-30T16:49:33.473024+00:00"
+  },
+  {
+    "id": "queibraviragazzi-1990",
+    "title": "Quei bravi ragazzi",
+    "year": 1990,
+    "director": "Martin Scorsese",
+    "actors": [
+      "Robert De Niro",
+      "Ray Liotta",
+      "Joe Pesci",
+      "Lorraine Bracco",
+      "Paul Sorvino",
+      "Frank Sivero",
+      "Michael Imperioli"
+    ],
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2006/03/273/locandinapg2.jpg",
+    "synopsis": "Henry Hill cresce affascinato dalla vita dei gangster e si fa strada nella criminalità organizzata di New York. Tra amicizie, denaro e violenza, scopre quanto siano fragili le regole e la lealtà del mondo a cui ha scelto di appartenere.",
+    "addedAt": "2026-12-30T16:58:06.482276+00:00"
+  },
+  {
+    "id": "willhuntinggenioribelle-1997",
+    "title": "Will Hunting - Genio ribelle",
+    "year": 1997,
+    "director": "Gus Van Sant",
+    "actors": [
+      "Matt Damon",
+      "Robin Williams",
+      "Ben Affleck",
+      "Minnie Driver",
+      "Stellan Skarsgård",
+      "Casey Affleck"
+    ],
+    "genres": [
+      "Drama"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2003/04/040/locandina.jpg",
+    "synopsis": "Un giovane addetto alle pulizie di Boston nasconde un talento eccezionale per la matematica. Quando un professore lo scopre, il percorso con uno psicologo lo spinge ad affrontare le proprie ferite e a scegliere che cosa desidera dalla vita.",
+    "addedAt": "2026-12-30T16:58:08.388104+00:00"
+  },
+  {
+    "id": "ilpadrinoparteiii-1990",
+    "title": "Il Padrino - Parte III",
+    "year": 1990,
+    "director": "Francis Ford Coppola",
+    "actors": [
+      "Al Pacino",
+      "Diane Keaton",
+      "Andy Garcia",
+      "Talia Shire",
+      "Eli Wallach",
+      "Joe Mantegna",
+      "Sofia Coppola",
+      "George Hamilton",
+      "Bridget Fonda"
+    ],
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2006/08/343/locandina.jpg",
+    "synopsis": "Michael Corleone tenta di rendere legittimo il proprio impero e di ricucire i rapporti con la famiglia. Nuove alleanze e vecchi legami criminali rendono però difficile lasciarsi alle spalle il passato e scegliere un erede.",
+    "addedAt": "2026-12-30T16:58:08.575121+00:00"
+  },
+  {
+    "id": "fullmetaljacket-1987",
+    "title": "Full Metal Jacket",
+    "year": 1987,
+    "director": "Stanley Kubrick",
+    "actors": [
+      "Matthew Modine",
+      "Vincent D’Onofrio",
+      "R. Lee Ermey",
+      "Adam Baldwin",
+      "Arliss Howard",
+      "Dorian Harewood",
+      "Kevyn Major Howard"
+    ],
+    "genres": [
+      "Historical",
+      "Drama"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2006/04/020/locandina.jpg",
+    "synopsis": "Un gruppo di giovani reclute affronta il durissimo addestramento dei Marines prima di essere mandato in Vietnam. Attraverso gli occhi di un soldato diventato reporter, il film segue la trasformazione degli uomini dentro la macchina della guerra.",
+    "addedAt": "2026-12-30T16:58:06.845287+00:00"
+  },
+  {
+    "id": "carlitosway-1993",
+    "title": "Carlito's Way",
+    "year": 1993,
+    "director": "Brian De Palma",
+    "actors": [
+      "Al Pacino",
+      "Sean Penn",
+      "Penelope Ann Miller",
+      "John Leguizamo",
+      "Luis Guzmán",
+      "Ingrid Rogers",
+      "Viggo Mortensen"
+    ],
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2002/08/308/locandina.jpg",
+    "synopsis": "Uscito di prigione, Carlito Brigante vuole abbandonare il crimine e costruire una nuova vita con la donna che ama. Ma le amicizie del passato e i favori dovuti al suo avvocato continuano a trascinarlo in un ambiente da cui è difficile fuggire.",
+    "addedAt": "2026-12-30T16:58:08.606416+00:00"
+  },
+  {
+    "id": "gliintoccabili-1987",
+    "title": "Gli intoccabili",
+    "year": 1987,
+    "director": "Brian De Palma",
+    "actors": [
+      "Kevin Costner",
+      "Sean Connery",
+      "Robert De Niro",
+      "Andy Garcia",
+      "Charles Martin Smith",
+      "Patricia Clarkson",
+      "Billy Drago"
+    ],
+    "genres": [
+      "Crime",
+      "Drama"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2006/02/168/locandina.jpg",
+    "synopsis": "Nella Chicago del Proibizionismo, l’agente Eliot Ness mette insieme una piccola squadra di uomini incorruttibili per fermare Al Capone. La lotta contro il suo impero diventa una sfida personale in una città dominata dalla corruzione.",
+    "addedAt": "2026-12-30T16:58:09.365489+00:00"
+  },
+  {
+    "id": "ronin-1998",
+    "title": "Ronin",
+    "year": 1998,
+    "director": "John Frankenheimer",
+    "actors": [
+      "Robert De Niro",
+      "Jean Reno",
+      "Natascha McElhone",
+      "Stellan Skarsgård",
+      "Sean Bean",
+      "Skipp Sudduth",
+      "Jonathan Pryce",
+      "Michael Lonsdale"
+    ],
+    "genres": [
+      "Action",
+      "Crime"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2006/07/192/locandina.jpg",
+    "synopsis": "Un gruppo di mercenari viene ingaggiato in Francia per recuperare una misteriosa valigetta. L’operazione si complica tra inseguimenti e tradimenti, costringendo un ex agente a capire di chi possa davvero fidarsi.",
+    "addedAt": "2026-12-30T16:58:09.078558+00:00"
+  },
+  {
+    "id": "americanbeauty-1999",
+    "title": "American Beauty",
+    "year": 1999,
+    "director": "Sam Mendes",
+    "actors": [
+      "Kevin Spacey",
+      "Annette Bening",
+      "Thora Birch",
+      "Wes Bentley",
+      "Mena Suvari",
+      "Chris Cooper",
+      "Allison Janney",
+      "Peter Gallagher"
+    ],
+    "genres": [
+      "Drama",
+      "Psychological"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2002/08/166/locandina.jpg",
+    "synopsis": "Un uomo di mezza età decide di ribellarsi alla routine di una vita apparentemente perfetta. La sua crisi fa emergere desideri, solitudini e contraddizioni nascosti dietro le facciate ordinate di una famiglia della periferia americana.",
+    "addedAt": "2026-12-30T16:58:09.136018+00:00"
+  },
+  {
+    "id": "zodiac-2007",
+    "title": "Zodiac",
+    "year": 2007,
+    "director": "David Fincher",
+    "actors": [
+      "Jake Gyllenhaal",
+      "Mark Ruffalo",
+      "Robert Downey Jr.",
+      "Anthony Edwards",
+      "Brian Cox",
+      "Elias Koteas",
+      "John Carroll Lynch",
+      "Chloë Sevigny"
+    ],
+    "genres": [
+      "Crime",
+      "Psychological"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2006/11/103/locandina.jpg",
+    "synopsis": "Un serial killer terrorizza la California e sfida la stampa con lettere e messaggi cifrati. Un vignettista, un giornalista e gli investigatori inseguono le tracce di un caso che finisce per assorbire anni delle loro vite.",
+    "addedAt": "2026-12-30T16:58:09.602517+00:00"
+  },
+  {
+    "id": "theprestige-2006",
+    "title": "The Prestige",
+    "year": 2006,
+    "director": "Christopher Nolan",
+    "actors": [
+      "Hugh Jackman",
+      "Christian Bale",
+      "Michael Caine",
+      "Scarlett Johansson",
+      "Rebecca Hall",
+      "Andy Serkis",
+      "David Bowie",
+      "Piper Perabo"
+    ],
+    "genres": [
+      "Drama",
+      "Psychological"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2006/08/101/locandina.jpg",
+    "synopsis": "Nella Londra di fine Ottocento, due illusionisti trasformano una rivalità professionale in un’ossessione. Il desiderio di superarsi li spinge a cercare numeri sempre più sorprendenti, mettendo a rischio affetti e identità.",
+    "addedAt": "2026-12-30T16:58:09.645361+00:00"
+  },
+  {
+    "id": "insomnia-2002",
+    "title": "Insomnia",
+    "year": 2002,
+    "director": "Christopher Nolan",
+    "actors": [
+      "Al Pacino",
+      "Robin Williams",
+      "Hilary Swank",
+      "Maura Tierney",
+      "Martin Donovan",
+      "Nicky Katt",
+      "Paul Dooley"
+    ],
+    "genres": [
+      "Crime",
+      "Psychological"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2002/11/004/locandina.jpg",
+    "synopsis": "Un detective di Los Angeles arriva in Alaska per indagare sull’omicidio di una ragazza. La luce continua dell’estate e un grave errore durante le indagini incrinano il suo equilibrio, mentre il sospettato cerca di manipolarlo.",
+    "addedAt": "2026-12-30T16:58:09.854676+00:00"
+  },
+  {
+    "id": "lavitaeunsogno-1993",
+    "title": "La vita è un sogno",
+    "year": 1993,
+    "director": "Richard Linklater",
+    "actors": [
+      "Jason London",
+      "Wiley Wiggins",
+      "Matthew McConaughey",
+      "Rory Cochrane",
+      "Ben Affleck",
+      "Parker Posey",
+      "Milla Jovovich",
+      "Joey Lauren Adams",
+      "Adam Goldberg",
+      "Cole Hauser"
+    ],
+    "genres": [
+      "American Comedy",
+      "Drama"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2007/22/012/locandina.jpg",
+    "synopsis": "In una cittadina del Texas, l’ultimo giorno di scuola del 1976 si allunga in una notte di feste, incontri e scorribande. Tra riti di passaggio e voglia di libertà, un gruppo di adolescenti cerca il proprio posto prima dell’estate.",
+    "addedAt": "2026-12-30T16:58:13.437152+00:00"
   }
 ]
