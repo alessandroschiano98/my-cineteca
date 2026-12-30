@@ -473,37 +473,6 @@
     ]
   },
   {
-    "id": "tv-manhunt-unabomber",
-    "title": "Manhunt: Unabomber",
-    "year": 2017,
-    "creators": [
-      "Andrew Sodroski",
-      "Jim Clemente",
-      "Tony Gittelson"
-    ],
-    "actors": [
-      "Sam Worthington",
-      "Paul Bettany",
-      "Chris Noth",
-      "Keisha Castle-Hughes",
-      "Jane Lynch",
-      "Mark Duplass",
-      "Lynn Collins"
-    ],
-    "genres": [
-      "Crime",
-      "Drama"
-    ],
-    "poster": "https://static.tvmaze.com/uploads/images/original_untouched/236/591453.jpg",
-    "synopsis": "Un profiler dell’FBI cerca un modo nuovo per identificare l’attentatore conosciuto come Unabomber. L’analisi del linguaggio diventa una pista decisiva in un’indagine segnata da pressioni, ostacoli e un confronto sempre più personale.",
-    "watchStatus": "seen",
-    "watchedSeasons": [
-      1
-    ],
-    "sourceUrl": "https://www.tvmaze.com/shows/9693/manhunt",
-    "addedAt": "2026-11-07T16:12:00.459300+00:00"
-  },
-  {
     "id": "tv-vikings",
     "title": "Vikings",
     "year": 2013,
@@ -964,7 +933,10 @@
     ],
     "poster": "https://static.tvmaze.com/uploads/images/original_untouched/641/1604671.jpg",
     "watchStatus": "seen",
-    "watchedSeasons": null,
+    "watchedSeasons": [
+      1,
+      2
+    ],
     "sourceUrl": "https://www.tvmaze.com/shows/75026/mobland",
     "addedAt": "2026-11-07T16:22:15.481534+00:00"
   },
@@ -1007,7 +979,12 @@
     ],
     "poster": "https://static.tvmaze.com/uploads/images/original_untouched/646/1615902.jpg",
     "watchStatus": "seen",
-    "watchedSeasons": null,
+    "watchedSeasons": [
+      1,
+      2,
+      3,
+      4
+    ],
     "sourceUrl": "https://www.tvmaze.com/shows/59344/tulsa-king",
     "addedAt": "2026-11-07T16:22:48.850473+00:00"
   },

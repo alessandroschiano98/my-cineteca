@@ -6810,5 +6810,100 @@
     "poster": "https://resizing.flixster.com/5-RB3KvgawbdBwrtPER-lHLG3jk=/ems.cHJkLWVtcy1hc3NldHMvbW92aWVzL2U4NGNkZDM2LWQ3NGEtNGFmNS05NzE3LTE1ZjJkZjA3OTA2ZC5qcGc=",
     "synopsis": "Dopo un incidente aereo, un veterano delle forze speciali e il suo cane da combattimento si ritrovano isolati nelle terre selvagge dell’Alaska. Per tornare in salvo devono affrontare un ambiente ostile, contando sull’addestramento e sul legame che li unisce.",
     "addedAt": "2026-12-30T16:33:18.051913+00:00"
+  },
+  {
+    "id": "worldwarz-2013",
+    "title": "World War Z",
+    "year": 2013,
+    "director": "Marc Forster",
+    "actors": [
+      "Brad Pitt",
+      "Mireille Enos",
+      "Daniella Kertesz",
+      "James Badge Dale",
+      "Matthew Fox",
+      "David Morse",
+      "Fana Mokoena",
+      "Peter Capaldi",
+      "Pierfrancesco Favino"
+    ],
+    "genres": [
+      "Action",
+      "Horror",
+      "Thriller"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2010/07/196/locandina.jpg",
+    "synopsis": "Una pandemia trasforma le persone in creature aggressive e mette in ginocchio intere nazioni. Un ex investigatore delle Nazioni Unite attraversa il mondo alla ricerca di una risposta, mentre cerca di proteggere la propria famiglia.",
+    "addedAt": "2026-12-30T16:40:19.735812+00:00"
+  },
+  {
+    "id": "thecounselorilprocuratore-2013",
+    "title": "The Counselor - Il procuratore",
+    "year": 2013,
+    "director": "Ridley Scott",
+    "actors": [
+      "Michael Fassbender",
+      "Penélope Cruz",
+      "Cameron Diaz",
+      "Javier Bardem",
+      "Brad Pitt",
+      "Toby Kebbell",
+      "Rosie Perez",
+      "Bruno Ganz"
+    ],
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2012/05/040/locandina.jpg",
+    "synopsis": "Un avvocato di successo entra in un affare legato al narcotraffico, convinto di poter controllare i rischi. Quando il piano si complica, scopre quanto siano fragili le sue certezze in un mondo governato dalla violenza e dal denaro.",
+    "addedAt": "2026-12-30T16:40:20.121552+00:00"
+  },
+  {
+    "id": "snatchlostrappo-2000",
+    "title": "Snatch - Lo strappo",
+    "year": 2000,
+    "director": "Guy Ritchie",
+    "actors": [
+      "Jason Statham",
+      "Brad Pitt",
+      "Benicio Del Toro",
+      "Dennis Farina",
+      "Alan Ford",
+      "Stephen Graham",
+      "Vinnie Jones",
+      "Rade Šerbedžija",
+      "Jason Flemyng"
+    ],
+    "genres": [
+      "Crime",
+      "Comedy"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2001/03/025/locandina.jpg",
+    "synopsis": "Un diamante rubato e un incontro di boxe truccato mettono in moto una catena di equivoci nella malavita londinese. Pugili, ricettatori e gangster si inseguono, mentre un imprevedibile combattente manda a monte ogni accordo.",
+    "addedAt": "2026-12-30T16:40:23.120248+00:00"
+  },
+  {
+    "id": "setteanniintibet-1997",
+    "title": "Sette anni in Tibet",
+    "year": 1997,
+    "director": "Jean-Jacques Annaud",
+    "actors": [
+      "Brad Pitt",
+      "David Thewlis",
+      "Jamyang Jamtsho Wangchuk",
+      "BD Wong",
+      "Mako",
+      "Lhakpa Tsamchoe",
+      "Ingeborga Dapkūnaitė"
+    ],
+    "genres": [
+      "Adventure",
+      "Drama"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2001/09/015/locandina.jpg",
+    "synopsis": "Durante la Seconda guerra mondiale, un alpinista austriaco raggiunge il Tibet dopo una lunga fuga. A Lhasa stringe amicizia con il giovane Dalai Lama, vivendo un incontro tra culture che cambia il suo modo di guardare la vita.",
+    "addedAt": "2026-12-30T16:40:23.452815+00:00"
   }
 ]
