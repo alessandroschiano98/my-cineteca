@@ -22,3 +22,10 @@ Ricerca per titolo, regista e cast; filtri per genere e decennio; ordinamento al
 ## Serie TV
 
 La collezione TV è in src/data/series.json, separata da quella dei film. Ogni serie conta una sola volta nelle classifiche, anche se sono registrate più stagioni. watchedSeasons indica solo le stagioni confermate; null significa che il numero non è stato specificato. Per le antologie, seasons contiene i titoli e i cast delle stagioni viste. Le pagine degli attori TV e le classifiche si aggiornano dal catalogo, escludendo i ruoli di sola voce. Schede e locandine: TVmaze; trame originali in italiano.
+
+
+## Foto degli attori
+
+I ritratti condivisi tra film e serie TV sono in `src/data/actor-photos.json`, indicizzati con `personKey`. Ogni foto conserva il collegamento alla fonte (con autore e licenza su Wikimedia Commons, oppure TVmaze). Le foto vengono caricate solo nella sezione attori; le immagini negli elenchi usano il caricamento differito. In caso di foto assente o non disponibile vengono mostrate le iniziali.
+
+Per aggiornare i dati: `python scripts/update-actor-photos.py` (Python 3, accesso a Internet, nessuna chiave API). Lo script conserva i ritratti già salvati e accetta solo nomi corrispondenti al catalogo. Dopo un aggiornamento controllare i nuovi abbinamenti prima di pubblicare.

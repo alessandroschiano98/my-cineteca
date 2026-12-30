@@ -6905,5 +6905,413 @@
     "poster": "https://pad.mymovies.it/filmclub/2001/09/015/locandina.jpg",
     "synopsis": "Durante la Seconda guerra mondiale, un alpinista austriaco raggiunge il Tibet dopo una lunga fuga. A Lhasa stringe amicizia con il giovane Dalai Lama, vivendo un incontro tra culture che cambia il suo modo di guardare la vita.",
     "addedAt": "2026-12-30T16:40:23.452815+00:00"
+  },
+  {
+    "id": "arrivederciprofessore-2018",
+    "title": "Arrivederci professore",
+    "year": 2018,
+    "director": "Wayne Roberts",
+    "actors": [
+      "Johnny Depp",
+      "Rosemarie DeWitt",
+      "Danny Huston",
+      "Zoey Deutch",
+      "Odessa Young",
+      "Ron Livingston",
+      "Devon Terrell"
+    ],
+    "genres": [
+      "Drama",
+      "Comedy"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2017/08/021/locandina.jpg",
+    "synopsis": "Dopo una diagnosi che cambia ogni prospettiva, un professore universitario decide di abbandonare le convenzioni e vivere con una nuova libertà. Tra lezioni fuori dagli schemi e rapporti familiari complicati, cerca un modo più sincero di affrontare il tempo che gli resta.",
+    "addedAt": "2026-12-30T16:43:33.731116+00:00"
+  },
+  {
+    "id": "theavengers-2012",
+    "title": "The Avengers",
+    "year": 2012,
+    "director": "Joss Whedon",
+    "actors": [
+      "Robert Downey Jr.",
+      "Chris Evans",
+      "Chris Hemsworth",
+      "Mark Ruffalo",
+      "Scarlett Johansson",
+      "Jeremy Renner",
+      "Tom Hiddleston",
+      "Samuel L. Jackson"
+    ],
+    "genres": [
+      "Heroes",
+      "Action",
+      "Adventure"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2009/03/107/locandina.jpg",
+    "synopsis": "Nick Fury riunisce un gruppo di eroi dalle personalità inconciliabili per fermare una minaccia contro la Terra. Per proteggere il pianeta, dovranno imparare a combattere insieme.",
+    "addedAt": "2026-12-30T16:49:20.331155+00:00"
+  },
+  {
+    "id": "avengersageofultron-2015",
+    "title": "Avengers: Age of Ultron",
+    "year": 2015,
+    "director": "Joss Whedon",
+    "actors": [
+      "Robert Downey Jr.",
+      "Chris Evans",
+      "Chris Hemsworth",
+      "Mark Ruffalo",
+      "Scarlett Johansson",
+      "Jeremy Renner",
+      "James Spader",
+      "Elizabeth Olsen",
+      "Aaron Taylor-Johnson",
+      "Paul Bettany"
+    ],
+    "genres": [
+      "Heroes",
+      "Action",
+      "Adventure"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2012/08/035/locandina.jpg",
+    "synopsis": "Un progetto nato per proteggere il mondo dà vita a una pericolosa intelligenza artificiale. Gli Avengers affrontano un nemico capace di sfruttare le loro paure e mettere in crisi la squadra.",
+    "addedAt": "2026-12-30T16:49:20.333013+00:00"
+  },
+  {
+    "id": "avengersinfinitywar-2018",
+    "title": "Avengers: Infinity War",
+    "year": 2018,
+    "director": "Anthony & Joe Russo",
+    "actors": [
+      "Robert Downey Jr.",
+      "Chris Hemsworth",
+      "Chris Evans",
+      "Mark Ruffalo",
+      "Scarlett Johansson",
+      "Benedict Cumberbatch",
+      "Tom Holland",
+      "Josh Brolin",
+      "Chris Pratt",
+      "Zoe Saldana"
+    ],
+    "genres": [
+      "Heroes",
+      "Action",
+      "Adventure"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2016/09/021/locandina.jpg",
+    "synopsis": "Thanos cerca le Gemme dell’Infinito per imporre la propria idea di equilibrio all’universo. Gli Avengers e i loro alleati si dividono su più fronti in una corsa disperata per fermarlo.",
+    "addedAt": "2026-12-30T16:49:20.539578+00:00"
+  },
+  {
+    "id": "avengersendgame-2019",
+    "title": "Avengers: Endgame",
+    "year": 2019,
+    "director": "Anthony & Joe Russo",
+    "actors": [
+      "Robert Downey Jr.",
+      "Chris Evans",
+      "Chris Hemsworth",
+      "Mark Ruffalo",
+      "Scarlett Johansson",
+      "Jeremy Renner",
+      "Paul Rudd",
+      "Brie Larson",
+      "Josh Brolin",
+      "Karen Gillan"
+    ],
+    "genres": [
+      "Heroes",
+      "Action",
+      "Adventure"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2018/12/029/locandina.jpg",
+    "synopsis": "Dopo una sconfitta devastante, gli Avengers rimasti cercano un modo per rimediare alle conseguenze delle azioni di Thanos. Una possibilità inattesa li spinge a tentare un’ultima missione insieme.",
+    "addedAt": "2026-12-30T16:49:27.350778+00:00"
+  },
+  {
+    "id": "avengersdoomsday-2026",
+    "title": "Avengers: Doomsday",
+    "year": 2026,
+    "director": "Anthony & Joe Russo",
+    "actors": [
+      "Robert Downey Jr.",
+      "Chris Hemsworth",
+      "Anthony Mackie",
+      "Sebastian Stan",
+      "Vanessa Kirby",
+      "Pedro Pascal",
+      "Paul Rudd",
+      "Letitia Wright",
+      "Tom Hiddleston",
+      "Florence Pugh",
+      "Patrick Stewart",
+      "Ian McKellen"
+    ],
+    "genres": [
+      "Heroes",
+      "Action",
+      "Adventure"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2024/07/294/locandinapg2.jpg",
+    "synopsis": "Una crisi che attraversa il multiverso costringe eroi di mondi diversi a unire le forze. Al centro della minaccia emerge Victor von Doom, un avversario capace di mettere in discussione ogni equilibrio.",
+    "addedAt": "2026-12-30T16:49:26.911924+00:00"
+  },
+  {
+    "id": "captainamericailprimovendicatore-2011",
+    "title": "Captain America - Il primo vendicatore",
+    "year": 2011,
+    "director": "Joe Johnston",
+    "actors": [
+      "Chris Evans",
+      "Hayley Atwell",
+      "Sebastian Stan",
+      "Hugo Weaving",
+      "Tommy Lee Jones",
+      "Stanley Tucci",
+      "Dominic Cooper"
+    ],
+    "genres": [
+      "Heroes",
+      "Action",
+      "Adventure"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2008/06/089/locandina.jpg",
+    "synopsis": "Durante la Seconda guerra mondiale, il fragile Steve Rogers accetta di partecipare a un esperimento che lo trasforma in un supersoldato. Con il nome di Captain America affronta l’HYDRA e il suo spietato comandante.",
+    "addedAt": "2026-12-30T16:49:26.395314+00:00"
+  },
+  {
+    "id": "captainamericathewintersoldier-2014",
+    "title": "Captain America - The Winter Soldier",
+    "year": 2014,
+    "director": "Anthony & Joe Russo",
+    "actors": [
+      "Chris Evans",
+      "Scarlett Johansson",
+      "Sebastian Stan",
+      "Anthony Mackie",
+      "Robert Redford",
+      "Samuel L. Jackson",
+      "Cobie Smulders",
+      "Frank Grillo"
+    ],
+    "genres": [
+      "Heroes",
+      "Action",
+      "Adventure"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2012/06/018/locandina.jpg",
+    "synopsis": "Un attentato fa emergere una cospirazione all’interno delle istituzioni di cui Steve Rogers si fida. Mentre cerca la verità con Natasha Romanoff, incontra un misterioso assassino legato al suo passato.",
+    "addedAt": "2026-12-30T16:49:27.448048+00:00"
+  },
+  {
+    "id": "captainamericacivilwar-2016",
+    "title": "Captain America: Civil War",
+    "year": 2016,
+    "director": "Anthony & Joe Russo",
+    "actors": [
+      "Chris Evans",
+      "Robert Downey Jr.",
+      "Scarlett Johansson",
+      "Sebastian Stan",
+      "Anthony Mackie",
+      "Chadwick Boseman",
+      "Tom Holland",
+      "Elizabeth Olsen",
+      "Paul Rudd",
+      "Daniel Brühl"
+    ],
+    "genres": [
+      "Heroes",
+      "Action",
+      "Adventure"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2015/02/088/locandina.jpg",
+    "synopsis": "La richiesta di sottoporre gli Avengers al controllo politico divide la squadra. Steve Rogers e Tony Stark si trovano su fronti opposti, mentre un caso personale rende il conflitto sempre più difficile da fermare.",
+    "addedAt": "2026-12-30T16:49:32.175017+00:00"
+  },
+  {
+    "id": "doctorstrange-2016",
+    "title": "Doctor Strange",
+    "year": 2016,
+    "director": "Scott Derrickson",
+    "actors": [
+      "Benedict Cumberbatch",
+      "Chiwetel Ejiofor",
+      "Rachel McAdams",
+      "Benedict Wong",
+      "Mads Mikkelsen",
+      "Tilda Swinton"
+    ],
+    "genres": [
+      "Heroes",
+      "Action",
+      "Adventure"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2010/06/111/locandina.jpg",
+    "synopsis": "Un brillante chirurgo perde l’uso delle mani e cerca una cura lontano dalla medicina tradizionale. Il viaggio lo conduce a un ordine di maestri delle arti mistiche e a realtà che non immaginava esistessero.",
+    "addedAt": "2026-12-30T16:49:27.781787+00:00"
+  },
+  {
+    "id": "doctorstrangenelmultiversodellafollia-2022",
+    "title": "Doctor Strange nel Multiverso della Follia",
+    "year": 2022,
+    "director": "Sam Raimi",
+    "actors": [
+      "Benedict Cumberbatch",
+      "Elizabeth Olsen",
+      "Xochitl Gomez",
+      "Benedict Wong",
+      "Rachel McAdams",
+      "Chiwetel Ejiofor"
+    ],
+    "genres": [
+      "Heroes",
+      "Action",
+      "Adventure"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2019/05/046/locandinapg1.jpg",
+    "synopsis": "Stephen Strange incontra una ragazza capace di viaggiare tra universi e cerca di proteggerla da una forza che la insegue. Il percorso attraverso realtà alternative lo mette di fronte alle conseguenze delle proprie scelte.",
+    "addedAt": "2026-12-30T16:49:31.574999+00:00"
+  },
+  {
+    "id": "blackpanther-2018",
+    "title": "Black Panther",
+    "year": 2018,
+    "director": "Ryan Coogler",
+    "actors": [
+      "Chadwick Boseman",
+      "Michael B. Jordan",
+      "Lupita Nyong’o",
+      "Danai Gurira",
+      "Martin Freeman",
+      "Daniel Kaluuya",
+      "Letitia Wright",
+      "Angela Bassett",
+      "Forest Whitaker"
+    ],
+    "genres": [
+      "Heroes",
+      "Action",
+      "Adventure"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2015/11/232/locandina.jpg",
+    "synopsis": "T’Challa torna in Wakanda per assumere il ruolo di re e protettore della nazione. L’arrivo di un rivale riapre ferite del passato e lo costringe a ripensare il rapporto del suo popolo con il resto del mondo.",
+    "addedAt": "2026-12-30T16:49:28.140135+00:00"
+  },
+  {
+    "id": "blackpantherwakandaforever-2022",
+    "title": "Black Panther: Wakanda Forever",
+    "year": 2022,
+    "director": "Ryan Coogler",
+    "actors": [
+      "Letitia Wright",
+      "Lupita Nyong’o",
+      "Danai Gurira",
+      "Winston Duke",
+      "Angela Bassett",
+      "Tenoch Huerta",
+      "Martin Freeman",
+      "Dominique Thorne"
+    ],
+    "genres": [
+      "Heroes",
+      "Action",
+      "Adventure"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2019/05/045/locandina.jpg",
+    "synopsis": "Il Wakanda affronta un lutto e le pressioni di potenze interessate alle sue risorse. Una nuova minaccia proveniente dal mare spinge Shuri e i suoi alleati a difendere il futuro della nazione.",
+    "addedAt": "2026-12-30T16:49:32.721204+00:00"
+  },
+  {
+    "id": "spidermanunnuovouniverso-2018",
+    "title": "Spider-Man - Un nuovo universo",
+    "year": 2018,
+    "director": "Bob Persichetti, Peter Ramsey, Rodney Rothman",
+    "actors": [
+      "Shameik Moore",
+      "Jake Johnson",
+      "Hailee Steinfeld",
+      "Mahershala Ali",
+      "Brian Tyree Henry",
+      "Lily Tomlin",
+      "Nicolas Cage",
+      "Liev Schreiber"
+    ],
+    "genres": [
+      "Heroes",
+      "Cartoon",
+      "Adventure"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2017/12/047/locandina.jpg",
+    "synopsis": "Miles Morales scopre di avere poteri simili a quelli di Spider-Man proprio mentre un esperimento apre passaggi tra universi. Con l’aiuto di altri eroi che indossano la stessa maschera, cerca il proprio modo di essere un supereroe.",
+    "addedAt": "2026-12-30T16:49:34.698091+00:00",
+    "voiceActors": [
+      "Shameik Moore",
+      "Jake Johnson",
+      "Hailee Steinfeld",
+      "Mahershala Ali",
+      "Brian Tyree Henry",
+      "Lily Tomlin",
+      "Nicolas Cage",
+      "Liev Schreiber"
+    ]
+  },
+  {
+    "id": "spidermanacrossthespiderverse-2023",
+    "title": "Spider-Man: Across the Spider-Verse",
+    "year": 2023,
+    "director": "Joaquim Dos Santos, Kemp Powers, Justin K. Thompson",
+    "actors": [
+      "Shameik Moore",
+      "Hailee Steinfeld",
+      "Oscar Isaac",
+      "Jake Johnson",
+      "Issa Rae",
+      "Daniel Kaluuya",
+      "Jason Schwartzman",
+      "Brian Tyree Henry"
+    ],
+    "genres": [
+      "Heroes",
+      "Cartoon",
+      "Adventure"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2021/12/075/locandinapg2.jpg",
+    "synopsis": "Miles Morales ritrova Gwen Stacy e scopre una comunità di Spider-Man provenienti da altri universi. Quando entra in conflitto con le loro regole, deve decidere che cosa significhi salvare le persone a cui tiene.",
+    "addedAt": "2026-12-30T16:49:34.962021+00:00",
+    "voiceActors": [
+      "Shameik Moore",
+      "Hailee Steinfeld",
+      "Oscar Isaac",
+      "Jake Johnson",
+      "Issa Rae",
+      "Daniel Kaluuya",
+      "Jason Schwartzman",
+      "Brian Tyree Henry"
+    ]
+  },
+  {
+    "id": "venom-2018",
+    "title": "Venom",
+    "year": 2018,
+    "director": "Ruben Fleischer",
+    "actors": [
+      "Tom Hardy",
+      "Michelle Williams",
+      "Riz Ahmed",
+      "Scott Haze",
+      "Reid Scott",
+      "Jenny Slate"
+    ],
+    "genres": [
+      "Heroes",
+      "Action",
+      "Adventure"
+    ],
+    "poster": "https://pad.mymovies.it/filmclub/2009/09/193/locandina.jpg",
+    "synopsis": "Il giornalista Eddie Brock entra in contatto con un organismo alieno che si lega al suo corpo. Costretto a convivere con una presenza imprevedibile, scopre poteri pericolosi e un complotto che minaccia la città.",
+    "addedAt": "2026-12-30T16:49:33.473024+00:00"
   }
 ]
