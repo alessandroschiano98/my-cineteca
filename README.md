@@ -1,6 +1,6 @@
-# My Cineteca
+# VISIOLOGY
 
-Archivio personale in React. 387 film con brevi trame conservati in `src/data/catalog.json`.
+Archivio personale in React. Film con brevi trame conservati in `src/data/catalog.json`.
 
 ## Aprire il sito
 
@@ -29,3 +29,8 @@ La collezione TV è in src/data/series.json, separata da quella dei film. Ogni s
 I ritratti condivisi tra film e serie TV sono in `src/data/actor-photos.json`, indicizzati con `personKey`. Ogni foto conserva il collegamento alla fonte (con autore e licenza su Wikimedia Commons, oppure TVmaze). Le foto vengono caricate solo nella sezione attori; le immagini negli elenchi usano il caricamento differito. In caso di foto assente o non disponibile vengono mostrate le iniziali.
 
 Per aggiornare i dati: `python scripts/update-actor-photos.py` (Python 3, accesso a Internet, nessuna chiave API). Lo script conserva i ritratti già salvati e accetta solo nomi corrispondenti al catalogo. Dopo un aggiornamento controllare i nuovi abbinamenti prima di pubblicare.
+
+
+## Marchio
+
+Il nome pubblico è VISIOLOGY. Il logo vettoriale `public/visiology-wordmark.svg` usa l’occhio originale al posto della prima O; la favicon conserva lo stesso occhio. Per rigenerarlo su Windows: `powershell -File scripts/build-wordmark.ps1` (Arial Nova Bold).
